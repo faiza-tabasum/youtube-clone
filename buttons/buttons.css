@@ -1,0 +1,39 @@
+ .shop:hover {
+     text-decoration-line: underline;
+     cursor: pointer;
+ }
+
+ .shop {
+     margin-left: 12px;
+ }
+
+ .holiday {
+     background-color: #E34140;
+     color: rgb(249, 254, 254);
+     text-align: center;
+     margin-top: 20px;
+     height: 40px;
+     padding-top: 19px;
+     font: Roboto;
+
+ }
+
+
+ .question {
+     font-size: 50px;
+     font-weight: bolder;
+     margin-block: 20px;
+     text-align: center;
+     font: 40px Arial;
+ }
+
+ .help {
+     margin-top: 20px;
+     margin-bottom: 20px;
+     text-align: center;
+ }
+
+ .learn {
+     color: hsl(201, 100%, 50%);
+     text-align: center;
+ }
